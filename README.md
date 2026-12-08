@@ -1,5 +1,5 @@
 # Ex:09 Event Registration Web Application
-## Date: 29.05.2026
+## Date: 29.11.2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -499,7 +499,7 @@ style3.css
 
 
 ## OUTPUT:
-![alt text](<fundwe 9 ss.jpg>)
+<img width="1447" height="733" alt="Fwad Exp 9" src="https://github.com/user-attachments/assets/31148738-5972-48b6-a02b-726626565f73" />
 
 
 ## RESULT:
